@@ -1,0 +1,38 @@
+image: python:3.11
+
+stages:
+  - test
+  - main
+
+before_script:
+  - pip config set global.index-url https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple
+  - pip install flake8
+  - pip install -r requirements.txt
+  - pip install scapy
+  - python -m compileall .
+
+test:
+  stage: test
+  script:
+    - which python
+    - python -V && pip freeze
+    - id
+  tags:
+    - test
+
+lint:
+  stage: test
+  script:
+    - flake8 ./chap0x05/port_scanner.py --output-file=flake8.log
+  artifacts:
+    paths:
+      - flake8.log
+  tags:
+    - test
+
+chap0x05:
+  stage: main
+  script:
+    - python ./chap0x05/port_scanner.py --target-ip www.cuc.edu.cn --target-ports 22,80,443,8080
+  tags:
+    - chap0x05

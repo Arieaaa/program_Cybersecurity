@@ -1,0 +1,33 @@
+Scan results for www.cuc.edu.cn:
+Port 22:
+  TCP Connect Scan: filtered
+  TCP Stealth Scan: filtered
+  TCP Xmas Scan: filtered or open
+  TCP FIN Scan: filtered or open
+  TCP Null Scan: filtered or open
+  UDP Scan: open or filtered
+----------------------------------------
+Port 80:
+  TCP Connect Scan: open
+  TCP Stealth Scan: open
+  TCP Xmas Scan: filtered or open
+  TCP FIN Scan: filtered or open
+  TCP Null Scan: filtered or open
+  UDP Scan: open or filtered
+----------------------------------------
+Port 443:
+  TCP Connect Scan: open
+  TCP Stealth Scan: open
+  TCP Xmas Scan: filtered or open
+  TCP FIN Scan: filtered or open
+  TCP Null Scan: filtered or open
+  UDP Scan: open or filtered
+----------------------------------------
+Port 8080:
+  TCP Connect Scan: filtered
+  TCP Stealth Scan: filtered
+  TCP Xmas Scan: filtered or open
+  TCP FIN Scan: filtered or open
+  TCP Null Scan: filtered or open
+  UDP Scan: open or filtered
+----------------------------------------
